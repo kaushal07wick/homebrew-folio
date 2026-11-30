@@ -16,4 +16,4 @@ brew install --cask --appdir="$HOME/Applications" --adopt kaushal07wick/folio/fo
 
 Both architectures use versioned release archives and SHA-256 checksums. Folio can also update itself. Removing the application keeps your presentation library and history.
 
-[Downloads and documentation](https://github.com/kaushal07wick/folio-releases)
+[Folio website and downloads](https://folio.frommybalcony.com/)
