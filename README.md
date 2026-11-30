@@ -6,6 +6,8 @@ A Homebrew cask for Folio on Apple Silicon and Intel Macs.
 brew install --cask kaushal07wick/folio/folio
 ```
 
+If Homebrew asks to trust this third-party cask, run `brew trust --cask kaushal07wick/folio/folio` and retry.
+
 To manage an existing installation in your user Applications folder:
 
 ```sh
